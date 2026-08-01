@@ -4,9 +4,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const typingTextElement = document.getElementById('typing-text');
     const roles = [
         "Full-Stack Web Developer",
-        "MERN Stack Specialist",
-        "AI & NLP Enthusiast",
-        "Computer Science Student"
+        "AI & Machine Learning Intern",
+        "Software Engineer Aspirant",
+        "Computer Science & Tech Undergraduate"
     ];
     
     let roleIndex = 0;
